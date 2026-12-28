@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.ref == 'refs/heads/main' && github.repository == 'HyeYeonLee0112/Baekjoon'
+    if: github.ref == 'refs/heads/main' && github.repository == 'HyeYeonLee0112/OnlineJudge'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
