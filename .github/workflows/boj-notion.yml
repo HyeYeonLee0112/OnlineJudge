@@ -5,6 +5,8 @@ on:
     paths:
       - '백준/**/README.md'
       - '**/백준/**/README.md'
+      - '프로그래머스/**/README.md'
+      - '**/프로그래머스/**/README.md'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -33,5 +35,6 @@ jobs:
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           BOJ_NOTION_CONFIG: ${{ secrets.BOJ_NOTION_CONFIG }}
+          BOJ_NOTION_DAILY: ${{ secrets.BOJ_NOTION_DAILY }}
           DRY_RUN: ${{ inputs.dry_run || false }}
         run: python3 -I -B .github/scripts/boj_notion.py
