@@ -1,4 +1,4 @@
-# [Unrated] 생태학 - 4358 
+# [Silver II] 생태학 - 4358 
 
 [문제 링크](https://acmicpc.net/problem/4358) 
 

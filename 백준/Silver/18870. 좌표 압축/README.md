@@ -1,4 +1,4 @@
-# [Unrated] 좌표 압축 - 18870 
+# [Silver II] 좌표 압축 - 18870 
 
 [문제 링크](https://acmicpc.net/problem/18870) 
 
