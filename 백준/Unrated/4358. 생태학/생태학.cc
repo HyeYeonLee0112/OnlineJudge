@@ -26,11 +26,10 @@ int main() {
     }
 
     //출력
-    float percent;
-    for(const auto& it: map){
+    double percent;
+    for(const auto& [tree, count]: map){
 
-        tree = it.first;
-        percent = ((float)map[tree] / total) * 100 ;
+        percent = ((float)count / total) * 100 ;
         cout << tree << " " << fixed << setprecision(4) << percent << "\n";
     }
     return 0;
