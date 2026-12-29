@@ -6,7 +6,8 @@ using ll = long long;
 
 int main() {
     ios::sync_with_stdio(false);
-    cin.tie(nullptr);
+    cin.tie(0);
+	cout.tie(0);
 
     //이름 사전 순 출력
     map<string, ll> map;
@@ -14,14 +15,7 @@ int main() {
     ll total=0;
     string tree;
     while(getline(cin, tree)){
-
-
-        if(map.count(tree)==0){
-            map[tree]=1;
-        }
-        else
-            ++map[tree];
-
+        ++map[tree];
         ++total;
     }
 
