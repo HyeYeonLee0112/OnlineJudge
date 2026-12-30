@@ -6,17 +6,13 @@ using namespace std;
 
 vector<string> solution(vector<string> strings, int n) {
     auto cmp = [&](string a, string b){
-        if(a[n] < b[n])
-            return true;
-        else if(a[n] > b[n])
-            return false;
+        if(a[n] != b[n])
+            return (a[n] < b[n]);
         else{
-            if(a < b)
-                return true;
-            else
-                return false;
+            return a < b;
         }
     };
+    
     sort(strings.begin(), strings.end(), cmp);
     return strings;
 }
